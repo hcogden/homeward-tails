@@ -8,6 +8,7 @@
 # == Schema Information
 #
 # Table name: form_submissions
+# Database name: primary
 #
 #  id              :bigint           not null, primary key
 #  csv_timestamp   :datetime

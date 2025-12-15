@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: pets
+# Database name: primary
 #
 #  id                 :bigint           not null, primary key
 #  application_paused :boolean          default(FALSE), not null

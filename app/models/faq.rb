@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: faqs
+# Database name: primary
 #
 #  id              :bigint           not null, primary key
 #  answer          :text             not null

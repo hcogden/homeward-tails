@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: form_answers
+# Database name: primary
 #
 #  id                 :bigint           not null, primary key
 #  question_snapshot  :json             not null

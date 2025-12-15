@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: form_profiles
+# Database name: primary
 #
 #  id           :bigint           not null, primary key
 #  profile_type :string           not null

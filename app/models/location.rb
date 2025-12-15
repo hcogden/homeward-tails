@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: locations
+# Database name: primary
 #
 #  id             :bigint           not null, primary key
 #  city_town      :string

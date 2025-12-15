@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: organizations
+# Database name: primary
 #
 #  id                :bigint           not null, primary key
 #  active            :boolean          default(TRUE), not null

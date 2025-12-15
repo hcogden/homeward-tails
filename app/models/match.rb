@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: matches
+# Database name: primary
 #
 #  id              :bigint           not null, primary key
 #  end_date        :datetime

@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: default_pet_tasks
+# Database name: primary
 #
 #  id              :bigint           not null, primary key
 #  description     :string

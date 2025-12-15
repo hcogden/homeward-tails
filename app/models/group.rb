@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: groups
+# Database name: primary
 #
 #  id              :bigint           not null, primary key
 #  name            :integer          not null

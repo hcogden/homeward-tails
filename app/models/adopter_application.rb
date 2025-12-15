@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: adopter_applications
+# Database name: primary
 #
 #  id              :bigint           not null, primary key
 #  profile_show    :boolean          default(TRUE)

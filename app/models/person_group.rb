@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: person_groups
+# Database name: primary
 #
 #  id             :bigint           not null, primary key
 #  deactivated_at :datetime

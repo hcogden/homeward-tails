@@ -1,6 +1,7 @@
 # == Schema Information
 #
 # Table name: custom_pages
+# Database name: primary
 #
 #  id                 :bigint           not null, primary key
 #  about              :text
